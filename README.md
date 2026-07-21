@@ -4,8 +4,6 @@ Explainable AI-style triage for genomic variants with RNA-seq expression evidenc
 
 GeneInsight AI is a small, GitHub-ready bioinformatics project that ranks candidate variants by combining variant-level evidence, population frequency, known clinical annotations, cancer knowledge-base signals, and RNA expression support. It produces a transparent ranked table plus a Markdown report that explains why each top candidate was prioritized.
 
-This project is designed to demonstrate practical bioinformatics engineering skills: Python, NGS/variant analysis concepts, transcriptomics integration, reproducible CLI workflows, interpretable scoring, automated tests, and scientific reporting.
-
 ## Why This Project Matters
 
 Bioinformatics teams often need to triage long lists of variants and connect them with expression-level evidence. A useful first-pass tool should be reproducible, inspectable, and easy to extend. GeneInsight AI is not a clinical diagnostic tool; it is a research-oriented prototype for prioritizing variants and generating evidence summaries.
@@ -119,11 +117,3 @@ gene  log2fc  padj
 - Add optional embedding/RAG layer for literature summaries.
 - Add Dockerfile for reproducible containerized execution.
 - Add a CI badge after publishing the repository.
-
-## Suggested GitHub Description
-
-Explainable AI-style variant prioritization tool that integrates NGS variant annotations with RNA-seq expression evidence and generates transparent research-triage reports.
-
-## Disclaimer
-
-This project is for research and portfolio demonstration only. It is not validated for clinical diagnosis, treatment selection, or patient management.
