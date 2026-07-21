@@ -1,0 +1,3 @@
+# GeneInsight AI currently uses only the Python standard library.
+# Optional future additions: pandas, scikit-learn, streamlit, biopython.
+

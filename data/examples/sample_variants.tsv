@@ -1,0 +1,12 @@
+sample_id	chrom	pos	ref	alt	gene	transcript	consequence	clinvar	gnomad_af	cosmic_count	cancer_gene
+TUMOR_001	17	7579472	G	A	TP53	NM_000546	missense_variant	pathogenic	0.00002	128	yes
+TUMOR_001	7	55249071	G	T	EGFR	NM_005228	missense_variant	likely_pathogenic	0.0001	76	yes
+TUMOR_001	13	32316461	C	T	BRCA2	NM_000059	stop_gained	pathogenic	0.00005	14	yes
+TUMOR_001	12	25398284	C	A	KRAS	NM_004985	missense_variant	pathogenic	0.0003	220	yes
+TUMOR_001	1	115256529	T	C	NRAS	NM_002524	missense_variant	conflicting_interpretations	0.002	18	yes
+TUMOR_001	3	178936091	A	G	PIK3CA	NM_006218	missense_variant	uncertain_significance	0.0008	48	yes
+TUMOR_001	11	108121592	G	A	ATM	NM_000051	splice_donor_variant	likely_pathogenic	0.0004	9	yes
+TUMOR_001	5	112175211	C	T	APC	NM_000038	synonymous_variant	benign	0.083	0	yes
+TUMOR_001	2	47641559	A	G	MSH2	NM_000251	intron_variant	uncertain_significance	0.031	2	yes
+TUMOR_001	16	2364138	G	C	PDPK1	NM_002613	missense_variant	not_provided	0.012	1	no
+
